@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Debaters Circle | Giving Every Young Voice in India the Confidence to Be Heard</title>
+  <style>
+    :root {
+      --blue-950: #081a4b;
+      --blue-900: #0d2b75;
+      --blue-800: #1340a8;
+      --blue-700: #1a56db;
+      --blue-600: #2563eb;
+      --blue-500: #3b82f6;
+      --blue-300: #93c5fd;
+      --blue-100: #dbeafe;
+      --blue-50: #eff6ff;
+      --white: #ffffff;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --shadow-sm: 0 4px 14px rgba(13, 43, 117, 0.08);
+      --shadow-md: 0 12px 32px rgba(13, 43, 117, 0.12);
+      --shadow-lg: 0 20px 48px rgba(8, 26, 75, 0.18);
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--blue-950);
+      background: var(--white);
+    }
+
+    body {
+      line-height: 1.6;
+      overflow-x: hidden;
+      background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 45%, #e6f0ff 100%);
+    }
+
+    /* Utility & Layout */
+    .container {
+      width: min(1140px, 92%);
+      margin: 0 auto;
+    }
+
+    section {
+      padding: 88px 0;
+      position: relative;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 48px;
+    }
+
+    .section-header.centered {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue-700);
+      background: linear-gradient(90deg, var(--blue-50), var(--blue-100));
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(37, 99, 235, 0.18);
+      margin-bottom: 14px;
+    }
+
+    h1, h2, h3, h4 {
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-size: clamp(1.9rem, 3.2vw, 2.75rem);
+      color: var(--blue-950);
+      margin-bottom: 14px;
+    }
+
+    .lead {
+      font-size: 1.125rem;
+      color: var(--slate-600);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue-600) 0%, var(--blue-800) 100%);
+      color: var(--white);
+      box-shadow: 0 8px 20px rgba(26, 86, 219, 0.3);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(26, 86, 219, 0.42);
+    }
+
+    .btn-white {
+      background: var(--white);
+      color: var(--blue-800);
+      box-shadow: 0 8px 20px rgba(8, 26, 75, 0.14);
+    }
+
+    .btn-white:hover {
+      transform: translateY(-2px);
+      background: var(--blue-50);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.22);
+      transform: translateY(-2px);
+    }
+
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(37, 99, 235, 0.1);
+      transition: var(--transition);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--blue-950);
+      font-weight: 800;
+      font-size: 1.15rem;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-900));
+      display: grid;
+      place-items: center;
+      color: var(--white);
+      font-weight: 900;
+      box-shadow: 0 4px 12px rgba(26, 86, 219, 0.28);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--slate-700);
+      font-weight: 600;
+      font-size: 0.94rem;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--blue-700);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -6px;
+      width: 100%;
+      height: 2.5px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--blue-500), var(--blue-800));
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--blue-950);
+      cursor: pointer;
+      padding: 6px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #071948 0%, #0f348b 42%, #1d5ee0 78%, #60a5fa 100%);
+      color: var(--white);
+      padding: 104px 0 112px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero-orb {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(2px);
+    }
+
+    .orb-1 {
+      width: 440px;
+      height: 440px;
+      top: -120px;
+      right: -90px;
+      background: radial-gradient(circle, rgba(147, 197, 253, 0.28) 0%, rgba(59, 130, 246, 0.04) 70%);
+    }
+
+    .orb-2 {
+      width: 300px;
+      height: 300px;
+      bottom: -110px;
+      left: -80px;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 70%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(10px);
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 22px;
+      color: #e0eeff;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 4.6vw, 3.8rem);
+      margin-bottom: 18px;
+      color: var(--white);
+    }
+
+    .hero-sub {
+      font-size: clamp(1.1rem, 1.8vw, 1.32rem);
+      color: rgba(235, 245, 255, 0.92);
+      margin-bottom: 32px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .hero-partner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-partner strong {
+      color: var(--white);
+    }
+
+    /* Hero Interactive Card */
+    .hero-card {
+      background: rgba(255, 255, 255, 0.96);
+      color: var(--blue-950);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+
+    .hero-card-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--blue-700);
+      background: var(--blue-50);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 10px;
+    }
+
+    .hero-card p {
+      color: var(--slate-600);
+      font-size: 0.96rem;
+      margin-bottom: 20px;
+    }
+
+    .quick-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .stat-box {
+      background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+      border: 1px solid var(--blue-100);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--blue-700);
+    }
+
+    .stat-box span {
+      font-size: 0.82rem;
+      color: var(--slate-600);
+      font-weight: 600;
+    }
+
+    /* Problem & Beliefs Section */
+    .problem-section {
+      background: linear-gradient(180deg, #ffffff 0%, #f0f6ff 100%);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+      border: 1px solid rgba(37, 99, 235, 0.14);
+      border-radius: var(--radius-md);
+      padding: 30px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(37, 99, 235, 0.35);
+    }
+
+    .card-accent-left {
+      border-left: 5px solid var(--blue-600);
+    }
+
+    .card-accent-sky {
+      border-left: 5px solid var(--blue-300);
+    }
+
+    .card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 10px;
+      color: var(--blue-950);
+    }
+
+    .card p {
+      color: var(--slate-600);
+    }
+
+    .belief-banner {
+      margin-top: 28px;
+      background: linear-gradient(90deg, var(--blue-900) 0%, var(--blue-700) 100%);
+      color: var(--white);
+      padding: 22px 28px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-md);
+    }
+
+    .belief-banner p {
+      font-weight: 600;
+      font-size: 1.04rem;
+    }
+
+    /* Beliefs Interactive Grid */
+    .beliefs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 56px;
+    }
+
+    .belief-card {
+      background: var(--white);
+      border: 1px solid var(--blue-100);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .belief-card:hover,
+    .belief-card.active {
+      background: linear-gradient(135deg, #ffffff 0%, #e8f2ff 100%);
+      border-color: var(--blue-500);
+      box-shadow: var(--shadow-md);
+    }
+
+    .belief-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .belief-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .belief-extra {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--blue-300);
+      font-size: 0.9rem;
+      color: var(--blue-800);
+      font-weight: 500;
+      display: none;
+    }
+
+    .belief-card.active .belief-extra {
+      display: block;
+      animation: fadeIn 0.25s ease;
+    }
+
+    /* Vision & Mission */
+    .vision-section {
+      background: linear-gradient(180deg, #eef5ff 0%, #ffffff 100%);
+    }
+
+    .vm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 26px;
+    }
+
+    .vision-box {
+      background: linear-gradient(145deg, #0d2b75 0%, #1d5ee0 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .mission-box {
+      background: linear-gradient(145deg, #ffffff 0%, #ebf3ff 100%);
+      color: var(--blue-950);
+      border: 1.5px solid var(--blue-300);
+      border-radius: var(--radius-lg);
+      padding: 38px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .vm-label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      display: inline-block;
+    }
+
+    .vision-box .vm-label {
+      color: var(--blue-300);
+    }
+
+    .mission-box .vm-label {
+      color: var(--blue-600);
+    }
+
+    .vm-text {
+      font-size: clamp(1.2rem, 2vw, 1.48rem);
+      font-weight: 700;
+      line-height: 1.45;
+    }
+
+    .why-debate-bar {
+      margin-top: 32px;
+      background: var(--white);
+      border: 1px solid var(--blue-100);
+      border-radius: var(--radius-md);
+      padding: 24px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .skill-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-pill {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--blue-50), var(--blue-100));
+      color: var(--blue-800);
+      font-weight: 700;
+      font-size: 0.9rem;
+      border: 1px solid rgba(37, 99, 235, 0.2);
+    }
+
+    /* Four Pillars Interactive Stepper */
+    .pillars-section {
+      background: linear-gradient(180deg, #ffffff 0%, #e8f1ff 100%);
+    }
+
+    .pillars-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .pillar-tab {
+      background: var(--white);
+      border: 1.5px solid var(--blue-100);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      text-align: left;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-tab:hover {
+      border-color: var(--blue-500);
+      transform: translateY(-2px);
+    }
+
+    .pillar-tab.active {
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-900) 100%);
+      color: var(--white);
+      border-color: transparent;
+      box-shadow: var(--shadow-md);
+    }
+
+    .pillar-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--blue-500);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .pillar-tab.active .pillar-num {
+      color: var(--blue-300);
+    }
+
+    .pillar-tab h3 {
+      font-size: 1.25rem;
+      margin-bottom: 6px;
+    }
+
+    .pillar-tab p {
+      font-size: 0.9rem;
+      color: var(--slate-600);
+    }
+
+    .pillar-tab.active p {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .pillar-detail {
+      background: linear-gradient(135deg, #ffffff 0%, #f3f8ff 100%);
+      border: 1px solid var(--blue-200, #bfdbfe);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .pillar-highlight {
+      background: linear-gradient(135deg, var(--blue-50) 0%, var(--blue-100) 100%);
+      padding: 22px;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(37, 99, 235, 0.18);
+    }
+
+    /* Audience & Bootcamp */
+    .serve-section {
+      background: linear-gradient(180deg, #e8f1ff 0%, #ffffff 100%);
+    }
+
+    .audience-switch {
+      display: inline-flex;
+      background: var(--blue-50);
+      padding: 6px;
+      border-radius: 999px;
+      border: 1px solid var(--blue-100);
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .aud-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      color: var(--slate-700);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .aud-btn.active {
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white);
+      box-shadow: 0 4px 12px rgba(26, 86, 219, 0.25);
+    }
+
+    .aud-panel {
+      background: var(--white);
+      border: 1px solid var(--blue-100);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .aud-checklist {
+      list-style: none;
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .aud-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+      color: var(--slate-700);
+    }
+
+    .check-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--blue-100);
+      color: var(--blue-700);
+      display: grid;
+      place-items: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .bootcamp-callout {
+      background: linear-gradient(135deg, #081a4b 0%, #1545b5 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 34px 38px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .price-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+      color: #dbeafe;
+    }
+
+    /* Interactive First Debate Builder */
+    .sandbox-section {
+      background: linear-gradient(180deg, #ffffff 0%, #eef5ff 100%);
+    }
+
+    .sandbox-card {
+      background: var(--white);
+      border: 1px solid var(--blue-100);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .motion-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 16px 0 24px;
+    }
+
+    .motion-chip {
+      background: var(--blue-50);
+      border: 1px solid var(--blue-100);
+      color: var(--blue-900);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .motion-chip.active {
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white);
+      border-color: transparent;
+    }
+
+    .stance-row {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+
+    .stance-btn {
+      padding: 10px 20px;
+      border-radius: 10px;
+      border: 1.5px solid var(--blue-300);
+      background: var(--white);
+      color: var(--blue-800);
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .stance-btn.active {
+      background: var(--blue-700);
+      color: var(--white);
+      border-color: var(--blue-700);
+    }
+
+    .speech-preview {
+      background: linear-gradient(135deg, #f5f9ff 0%, #e7f1ff 100%);
+      border: 1px solid var(--blue-200, #bfdbfe);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .speech-step {
+      margin-bottom: 12px;
+    }
+
+    .speech-step strong {
+      color: var(--blue-800);
+      display: inline-block;
+      min-width: 92px;
+    }
+
+    /* Partnership & Roadmap */
+    .road-section {
+      background: linear-gradient(180deg, #eef5ff 0%, #dbeafe 100%);
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 28px;
+    }
+
+    .step-card {
+      background: var(--white);
+      border: 1.5px solid var(--blue-100);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      cursor: pointer;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-card.active,
+    .step-card:hover {
+      border-color: var(--blue-600);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+    }
+
+    .step-badge {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .closing-quote {
+      margin-top: 38px;
+      text-align: center;
+      background: linear-gradient(135deg, #081a4b 0%, #1644b0 100%);
+      color: var(--white);
+      padding: 34px 28px;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .closing-quote p {
+      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--blue-950);
+      color: rgba(255, 255, 255, 0.78);
+      padding: 36px 0;
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 26, 75, 0.65);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 2000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+      animation: fadeIn 0.2s ease;
+    }
+
+    .modal {
+      background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+      border-radius: var(--radius-lg);
+      max-width: 480px;
+      width: 100%;
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      border: 1px solid var(--blue-100);
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--blue-50);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      color: var(--blue-900);
+      cursor: pointer;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 6px;
+      color: var(--blue-950);
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1.5px solid var(--blue-100);
+      font-size: 0.96rem;
+      outline: none;
+      background: var(--white);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--blue-600);
+    }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 18px 0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .two-col,
+      .beliefs-grid,
+      .vm-grid,
+      .pillar-detail,
+      .aud-panel,
+      .roadmap-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pillars-tabs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: var(--white);
+        flex-direction: column;
+        padding: 22px;
+        gap: 16px;
+        border-bottom: 1px solid var(--blue-100);
+        box-shadow: var(--shadow-md);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .pillars-tabs {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">DC</span>
+        <span>Debaters Circle</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#problem" class="nav-item">Why We Exist</a></li>
+        <li><a href="#vision" class="nav-item">Vision & Mission</a></li>
+        <li><a href="#pillars" class="nav-item">Four Pillars</a></li>
+        <li><a href="#serve" class="nav-item">Who We Serve</a></li>
+        <li><a href="#try-debate" class="nav-item">Try Debating</a></li>
+        <li><a href="#roadmap" class="nav-item">Roadmap</a></li>
+        <li><button class="btn btn-primary" onclick="openModal()">Join Rs. 250 Bootcamp</button></li>
+      </ul>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+        <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="hero-orb orb-1"></div>
+    <div class="hero-orb orb-2"></div>
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill">
+          <span>Vision Document</span> • <span>In collaboration with Debaters of India</span>
+        </div>
+        <h1>The Vision Behind Debaters Circle</h1>
+        <p class="hero-sub">
+          Giving every young voice in India the confidence to be heard.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-white" onclick="openModal()">Join the Debate Bootcamp (Rs. 250)</button>
+          <a href="#try-debate" class="btn btn-outline-light">Try a Beginner Motion</a>
+        </div>
+        <div class="hero-partner">
+          <span>Two teams, one mission:</span>
+          <strong>Debaters Circle &times; Debaters of India</strong>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <span class="hero-card-badge">Low Barriers, High Energy</span>
+        <h3>Access should never decide who gets to debate.</h3>
+        <p>
+          Whether you are in a metro or a smaller city, Debaters Circle gives beginners structure, friendly mentors, and a welcoming stage.
+        </p>
+        <div class="quick-stats">
+          <div class="stat-box">
+            <strong>Rs. 250</strong>
+            <span>Bootcamp Entry Fee</span>
+          </div>
+          <div class="stat-box">
+            <strong>4 Pillars</strong>
+            <span>Learn, Practice, Connect, Grow</span>
+          </div>
+        </div>
+        <a href="#pillars" class="btn btn-primary" style="width: 100%;">Explore How It Works &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- The Problem & What We Believe -->
+  <section class="problem-section" id="problem">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">The Problem We Saw</span>
+        <h2>Great debating talent is everywhere. Great opportunities are not.</h2>
+        <p class="lead">
+          Too many students across India have ideas worth sharing, yet never get the guidance or stage to develop them.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <div class="card card-accent-left">
+          <h3>Gatekept resources</h3>
+          <p>
+            Quality debate material and coaching have mostly stayed with a few well-resourced urban schools.
+          </p>
+        </div>
+        <div class="card card-accent-sky">
+          <h3>Talent left behind</h3>
+          <p>
+            Students in smaller cities often have the same spark but no guide, no feedback and no community.
+          </p>
+        </div>
+      </div>
+
+      <div class="belief-banner">
+        <p>Our partner, Debaters of India, was founded on the same belief: access should never decide who gets to debate.</p>
+        <a href="#partnership" class="btn btn-white">See Our Partnership</a>
+      </div>
+
+      <div class="section-header" style="margin-top: 72px; margin-bottom: 24px;">
+        <span class="eyebrow">What We Believe</span>
+        <h2>Four core beliefs that shape every session</h2>
+        <p class="lead">Click any belief card below to see how we bring it into the classroom.</p>
+      </div>
+
+      <div class="beliefs-grid">
+        <div class="belief-card active" onclick="toggleBelief(this)">
+          <div class="belief-head">
+            <h3>Every child has something to say</h3>
+            <span class="belief-icon">01</span>
+          </div>
+          <p>Debate gives that thought a structure and a stage.</p>
+          <div class="belief-extra">
+            In practice: We start with simple, relatable topics so first-time speakers feel comfortable organizing their thoughts in 3 clear steps.
+          </div>
+        </div>
+
+        <div class="belief-card" onclick="toggleBelief(this)">
+          <div class="belief-head">
+            <h3>Confidence can be taught</h3>
+            <span class="belief-icon">02</span>
+          </div>
+          <p>Speaking skills grow with practice, not privilege.</p>
+          <div class="belief-extra">
+            In practice: Supportive mentor feedback turns nervous pauses into calm, clear delivery over just a few rounds.
+          </div>
+        </div>
+
+        <div class="belief-card" onclick="toggleBelief(this)">
+          <div class="belief-head">
+            <h3>Disagreeing is a skill</h3>
+            <span class="belief-icon">03</span>
+          </div>
+          <p>Listening well and responding with reason builds better citizens.</p>
+          <div class="belief-extra">
+            In practice: Debaters learn to respond to ideas respectfully, strengthening empathy alongside persuasion.
+          </div>
+        </div>
+
+        <div class="belief-card" onclick="toggleBelief(this)">
+          <div class="belief-head">
+            <h3>Learning should be fun</h3>
+            <span class="belief-icon">04</span>
+          </div>
+          <p>When children enjoy it, they keep coming back.</p>
+          <div class="belief-extra">
+            In practice: High-energy games, team rounds, and peer encouragement keep beginners excited to speak again.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section class="vision-section" id="vision">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Our Vision & Mission</span>
+        <h2>Where our purpose meets action</h2>
+      </div>
+
+      <div class="vm-grid">
+        <div class="vision-box">
+          <span class="vm-label">Vision</span>
+          <p class="vm-text">
+            An India where every young person, in every city and school, can think clearly, speak boldly and listen respectfully.
+          </p>
+        </div>
+
+        <div class="mission-box">
+          <span class="vm-label">Mission</span>
+          <p class="vm-text">
+            Make debate beginner-friendly, affordable and exciting, and build a welcoming community that grows young leaders.
+          </p>
+        </div>
+      </div>
+
+      <div class="why-debate-bar">
+        <div>
+          <strong>Why debate?</strong>
+          <span style="color: var(--slate-600);"> It builds skills that matter in every career:</span>
+        </div>
+        <div class="skill-pills">
+          <span class="skill-pill">Confidence</span>
+          <span class="skill-pill">Critical Thinking</span>
+          <span class="skill-pill">Empathy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Four Pillars Interactive Section -->
+  <section class="pillars-section" id="pillars">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Four Pillars of Debaters Circle</span>
+        <h2>How we turn the vision into practice</h2>
+        <p class="lead">Select a pillar to explore how a beginner grows inside Debaters Circle.</p>
+      </div>
+
+      <div class="pillars-tabs">
+        <button class="pillar-tab active" onclick="selectPillar(0, this)">
+          <span class="pillar-num">Pillar 01</span>
+          <h3>Learn</h3>
+          <p>Simple, beginner-friendly teaching of how debate works.</p>
+        </button>
+
+        <button class="pillar-tab" onclick="selectPillar(1, this)">
+          <span class="pillar-num">Pillar 02</span>
+          <h3>Practice</h3>
+          <p>Hands-on rounds with mentors and instant feedback.</p>
+        </button>
+
+        <button class="pillar-tab" onclick="selectPillar(2, this)">
+          <span class="pillar-num">Pillar 03</span>
+          <h3>Connect</h3>
+          <p>A friendly community of young debaters across India.</p>
+        </button>
+
+        <button class="pillar-tab" onclick="selectPillar(3, this)">
+          <span class="pillar-num">Pillar 04</span>
+          <h3>Grow</h3>
+          <p>Pathways from first bootcamp to bigger stages and careers.</p>
+        </button>
+      </div>
+
+      <div class="pillar-detail" id="pillarDetail">
+        <div>
+          <span class="eyebrow" id="pdTag">Pillar 01 &bull; Learn</span>
+          <h3 id="pdTitle" style="font-size: 1.75rem; margin-bottom: 12px;">Zero jargon, beginner-first foundations</h3>
+          <p id="pdDesc" class="lead" style="font-size: 1.04rem;">
+            We break down argument building, active listening, and rebuttal into bite-sized lessons designed specifically for students stepping onto the speaking floor for the very first time.
+          </p>
+        </div>
+        <div class="pillar-highlight">
+          <strong style="color: var(--blue-800); display: block; margin-bottom: 8px;">What this looks like:</strong>
+          <p id="pdOutcome" style="color: var(--slate-700); font-weight: 500;">
+            Interactive introductory seminars and visual frameworks where every student knows exactly how to build their first 1-minute argument.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who We Serve & Rs. 250 Bootcamp -->
+  <section class="serve-section" id="serve">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Who We Serve & How</span>
+        <h2>Low barriers, high energy</h2>
+        <p class="lead">Switch between groups to see how Debaters Circle supports every part of the ecosystem.</p>
+      </div>
+
+      <div class="audience-switch">
+        <button class="aud-btn active" onclick="selectAudience('students', this)">Students</button>
+        <button class="aud-btn" onclick="selectAudience('schools', this)">Schools & Parents</button>
+        <button class="aud-btn" onclick="selectAudience('mentors', this)">Mentors</button>
+      </div>
+
+      <div class="aud-panel" id="audPanel">
+        <div>
+          <h3 id="audTitle" style="font-size: 1.65rem; margin-bottom: 10px;">Students</h3>
+          <p id="audDesc" class="lead" style="font-size: 1.05rem;">
+            Children new to debate who want confidence and a fun challenge.
+          </p>
+          <ul class="aud-checklist" id="audList">
+            <li><span class="check-dot">&#10003;</span> Beginner-friendly bootcamps with zero prior experience needed</li>
+            <li><span class="check-dot">&#10003;</span> Instant, encouraging feedback from trained mentors</li>
+            <li><span class="check-dot">&#10003;</span> Nationwide peer group across Indian cities</li>
+          </ul>
+        </div>
+        <div class="pillar-highlight">
+          <strong style="color: var(--blue-900); display: block; margin-bottom: 6px;">Ready to begin?</strong>
+          <p style="color: var(--slate-700); margin-bottom: 16px;">
+            Join our upcoming batch or partner with us to bring beginner debate to your school.
+          </p>
+          <button class="btn btn-primary" onclick="openModal()">Register Interest</button>
+        </div>
+      </div>
+
+      <div class="bootcamp-callout">
+        <div style="max-width: 680px;">
+          <span class="price-tag">Deliberately Affordable</span>
+          <h3 style="font-size: 1.55rem; margin-bottom: 8px;">The Debate Bootcamp costs only Rs. 250</h3>
+          <p style="color: rgba(235, 245, 255, 0.9);">
+            A deliberately low entry point so money is never the reason a child misses out.
+          </p>
+        </div>
+        <button class="btn btn-white" onclick="openModal()">Reserve a Bootcamp Spot &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Beginner Debate Sandbox -->
+  <section class="sandbox-section" id="try-debate">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Interactive First Step</span>
+        <h2>Build your first debate point in 10 seconds</h2>
+        <p class="lead">
+          Pick a beginner motion and choose your side to see how structure turns a simple thought into a strong speech.
+        </p>
+      </div>
+
+      <div class="sandbox-card">
+        <strong style="color: var(--blue-900);">1. Choose a Motion:</strong>
+        <div class="motion-chips">
+          <button class="motion-chip active" onclick="setMotion(0, this)">
+            Schools should have a weekly public speaking & debate hour
+          </button>
+          <button class="motion-chip" onclick="setMotion(1, this)">
+            Team projects teach more than solo exams
+          </button>
+          <button class="motion-chip" onclick="setMotion(2, this)">
+            Students should learn financial literacy before high school
+          </button>
+        </div>
+
+        <strong style="color: var(--blue-900); display: block; margin-bottom: 10px;">2. Choose Your Side:</strong>
+        <div class="stance-row">
+          <button class="stance-btn active" id="btnFor" onclick="setStance('for')">For the Motion (Proposition)</button>
+          <button class="stance-btn" id="btnAgainst" onclick="setStance('against')">Against the Motion (Opposition)</button>
+        </div>
+
+        <div class="speech-preview">
+          <div class="speech-step"><strong>Claim:</strong> <span id="spClaim"></span></div>
+          <div class="speech-step"><strong>Reason:</strong> <span id="spReason"></span></div>
+          <div class="speech-step" style="margin-bottom: 0;"><strong>Example:</strong> <span id="spExample"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partnership & Road Ahead -->
+  <section class="road-section" id="roadmap">
+    <div class="container">
+      <div class="section-header" id="partnership">
+        <span class="eyebrow">Why We Partner With Debaters of India</span>
+        <h2>Two teams, one mission</h2>
+        <p class="lead">
+          Together we can reach more students, share better material and make quality debate training feel normal, not rare.
+        </p>
+      </div>
+
+      <div class="two-col" style="margin-bottom: 64px;">
+        <div class="card card-accent-left">
+          <h3>India's biggest youth-led debate organisation</h3>
+          <p>
+            Debaters of India brings reach, resources and a nationwide community of young debaters.
+          </p>
+        </div>
+        <div class="card card-accent-sky">
+          <h3>Debaters Circle</h3>
+          <p>
+            We bring a focus on warm, beginner-first learning and a community that makes new debaters feel at home.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-bottom: 16px;">
+        <span class="eyebrow">The Road Ahead</span>
+        <h2>Where we are headed</h2>
+      </div>
+
+      <div class="roadmap-grid">
+        <div class="step-card active" onclick="selectStep(this)">
+          <span class="step-badge">Step 1: Start</span>
+          <h3>Ignite the first spark</h3>
+          <p style="color: var(--slate-600); margin-top: 8px;">
+            Introductory seminars and affordable bootcamps that welcome first-time debaters.
+          </p>
+        </div>
+
+        <div class="step-card" onclick="selectStep(this)">
+          <span class="step-badge">Step 2: Build</span>
+          <h3>Nurture consistency</h3>
+          <p style="color: var(--slate-600); margin-top: 8px;">
+            A lasting community, regular practice sessions and more trained mentors.
+          </p>
+        </div>
+
+        <div class="step-card" onclick="selectStep(this)">
+          <span class="step-badge">Step 3: Spread</span>
+          <h3>Scale across India</h3>
+          <p style="color: var(--slate-600); margin-top: 8px;">
+            Reach students in more cities and schools, with strong resources for all.
+          </p>
+        </div>
+      </div>
+
+      <div class="closing-quote">
+        <p>"Every great speaker starts as a beginner. Our job is to make that first step easy."</p>
+        <button class="btn btn-white" onclick="openModal()">Take the First Step Today</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color: var(--white);">Debaters Circle</strong> &bull; In collaboration with Debaters of India
+      </div>
+      <div>
+        Giving every young voice in India the confidence to be heard.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Registration Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" onclick="closeModalOnBackdrop(event)">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <div id="modalFormWrap">
+        <span class="eyebrow" style="margin-bottom: 10px;">Debate Bootcamp &bull; Rs. 250</span>
+        <h3 style="font-size: 1.5rem; margin-bottom: 6px;">Join Debaters Circle</h3>
+        <p style="color: var(--slate-600); font-size: 0.94rem; margin-bottom: 20px;">
+          Leave your details and we will share the next beginner-friendly bootcamp schedule.
+        </p>
+
+        <form id="bootcampForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="userName">Full Name</label>
+            <input type="text" id="userName" required placeholder="e.g., Aarav Sharma" />
+          </div>
+          <div class="form-group">
+            <label for="userRole">I am joining as a</label>
+            <select id="userRole">
+              <option value="Student">Student (Beginner Debater)</option>
+              <option value="School / Parent">School / Parent</option>
+              <option value="Mentor">Mentor (Experienced Debater)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="userCity">City</label>
+            <input type="text" id="userCity" required placeholder="e.g., Jaipur, Pune, Lucknow..." />
+          </div>
+          <div class="form-group">
+            <label for="userContact">Email or WhatsApp Number</label>
+            <input type="text" id="userContact" required placeholder="name@example.com or +91..." />
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Interest</button>
+        </form>
+      </div>
+
+      <div class="form-success" id="formSuccess">
+        <div style="width: 56px; height: 56px; border-radius: 50%; background: var(--blue-100); color: var(--blue-700); display: grid; place-items: center; margin: 0 auto 14px; font-size: 1.5rem; font-weight: 800;">&#10003;</div>
+        <h3 style="margin-bottom: 8px;">You're on the list!</h3>
+        <p id="successMsg" style="color: var(--slate-600); margin-bottom: 20px;"></p>
+        <button class="btn btn-primary" onclick="closeModal()">Back to Website</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+    });
+
+    document.querySelectorAll('.nav-item').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('open'));
+    });
+
+    // Scroll Spy
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-item');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 120;
+        if (window.scrollY >= top) current = sec.getAttribute('id');
+      });
+      navItems.forEach(item => {
+        item.classList.remove('active');
+        if (item.getAttribute('href') === '#' + current) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Beliefs Interactive Toggle
+    function toggleBelief(card) {
+      card.classList.toggle('active');
+    }
+
+    // Four Pillars Data
+    const pillars = [
+      {
+        tag: "Pillar 01 • Learn",
+        title: "Zero jargon, beginner-first foundations",
+        desc: "Simple, beginner-friendly teaching of how debate works—designed so any student can build and deliver a structured argument from day one.",
+        outcome: "Interactive introductory seminars and visual frameworks where every student learns how to turn a thought into a clear Claim, Reason, and Example."
+      },
+      {
+        tag: "Pillar 02 • Practice",
+        title: "Real rounds with supportive mentorship",
+        desc: "Hands-on rounds with mentors and instant feedback that celebrates effort while gently sharpening clarity, listening, and reasoning.",
+        outcome: "Small-group practice debates where every participant speaks, listens, and receives actionable encouragement right after their speech."
+      },
+      {
+        tag: "Pillar 03 • Connect",
+        title: "A welcoming nationwide community",
+        desc: "A friendly community of young debaters across India—connecting students from smaller towns and big cities in a shared space.",
+        outcome: "Peer groups and collaborative rounds backed by Debaters of India, ensuring no enthusiastic student ever feels isolated."
+      },
+      {
+        tag: "Pillar 04 • Grow",
+        title: "From first speech to bigger stages",
+        desc: "Pathways from first bootcamp to bigger stages and careers—building confidence, critical thinking, and empathy that last a lifetime.",
+        outcome: "Ongoing practice circuits, national tournaments, and opportunities for experienced learners to return as mentors."
+      }
+    ];
+
+    function selectPillar(index, btn) {
+      document.querySelectorAll('.pillar-tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      const p = pillars[index];
+      document.getElementById('pdTag').textContent = p.tag;
+      document.getElementById('pdTitle').textContent = p.title;
+      document.getElementById('pdDesc').textContent = p.desc;
+      document.getElementById('pdOutcome').textContent = p.outcome;
+    }
+
+    // Audience Switcher
+    const audiences = {
+      students: {
+        title: "Students",
+        desc: "Children new to debate who want confidence and a fun challenge.",
+        list: [
+          "Beginner-friendly bootcamps with zero prior experience needed",
+          "Instant, encouraging feedback from trained mentors",
+          "Nationwide peer group across Indian cities"
+        ]
+      },
+      schools: {
+        title: "Schools & parents",
+        desc: "Trusted programmes that support communication skills beyond the classroom.",
+        list: [
+          "Safe, structured environment that builds critical thinking and empathy",
+          "Affordable Rs. 250 entry point accessible to every family",
+          "Seamless introductory seminars for partner schools"
+        ]
+      },
+      mentors: {
+        title: "Mentors",
+        desc: "Experienced debaters who give back and shape the next batch.",
+        list: [
+          "Guide first-time speakers through their very first round",
+          "Share quality resources outside traditional urban hubs",
+          "Grow leadership within India's youth-led debate movement"
+        ]
+      }
+    };
+
+    function selectAudience(key, btn) {
+      document.querySelectorAll('.aud-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const data = audiences[key];
+      document.getElementById('audTitle').textContent = data.title;
+      document.getElementById('audDesc').textContent = data.desc;
+      document.getElementById('audList').innerHTML = data.list
+        .map(item => `<li><span class="check-dot">&#10003;</span> ${item}</li>`)
+        .join('');
+    }
+
+    // Interactive Debate Sandbox
+    const motions = [
+      {
+        for: {
+          claim: "Every school should dedicate one hour a week to public speaking and debate.",
+          reason: "Regular practice turns stage fright into structured thinking and teaches students how to listen respectfully.",
+          example: "Just like sports period builds physical fitness, a weekly debate hour ensures students from every background gain confidence early."
+        },
+        against: {
+          claim: "A mandatory weekly debate hour may not suit every learning style if forced all at once.",
+          reason: "Students who feel shy can thrive better when they opt into friendly, small-group clubs rather than graded classroom periods.",
+          example: "Optional weekend bootcamps create a low-pressure, high-energy space where children choose to speak because it feels fun."
+        }
+      },
+      {
+        for: {
+          claim: "Collaborative team projects teach deeper real-world skills than solo written exams.",
+          reason: "In future careers, young leaders solve problems by communicating, dividing work, and combining diverse viewpoints.",
+          example: "Preparing a debate case as a team teaches empathy, active listening, and shared accountability."
+        },
+        against: {
+          claim: "Solo exams remain important alongside group projects for measuring individual fundamentals.",
+          reason: "Without individual checks, quieter students in a team can sometimes get overshadowed by louder voices.",
+          example: "Combining solo preparation with structured speaking rounds ensures every student gets an equal turn to shine."
+        }
+      },
+      {
+        for: {
+          claim: "Students should learn practical financial literacy before entering high school.",
+          reason: "Understanding saving, budgeting, and smart choices early empowers young people from all economic backgrounds.",
+          example: "Knowing how small investments or everyday budgets work helps students make confident decisions as young adults."
+        },
+        against: {
+          claim: "Complex financial topics are better introduced gradually once core math and critical thinking are strong.",
+          reason: "Overloading younger curricula can crowd out foundational reading, expression, and curiosity.",
+          example: "Teaching critical reasoning through debate first equips students to understand finance faster later on."
+        }
+      }
+    ];
+
+    let currentMotion = 0;
+    let currentStance = 'for';
+
+    function renderSandbox() {
+      const m = motions[currentMotion][currentStance];
+      document.getElementById('spClaim').textContent = m.claim;
+      document.getElementById('spReason').textContent = m.reason;
+      document.getElementById('spExample').textContent = m.example;
+    }
+
+    function setMotion(idx, btn) {
+      currentMotion = idx;
+      document.querySelectorAll('.motion-chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      renderSandbox();
+    }
+
+    function setStance(stance) {
+      currentStance = stance;
+      document.getElementById('btnFor').classList.toggle('active', stance === 'for');
+      document.getElementById('btnAgainst').classList.toggle('active', stance === 'against');
+      renderSandbox();
+    }
+
+    renderSandbox();
+
+    // Roadmap highlight
+    function selectStep(card) {
+      document.querySelectorAll('.step-card').forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+    }
+
+    // Modal Controls
+    const backdrop = document.getElementById('modalBackdrop');
+    function openModal() {
+      document.getElementById('modalFormWrap').style.display = 'block';
+      document.getElementById('formSuccess').style.display = 'none';
+      backdrop.classList.add('open');
+    }
+
+    function closeModal() {
+      backdrop.classList.remove('open');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target === backdrop) closeModal();
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('userName').value.trim();
+      const role = document.getElementById('userRole').value;
+      const city = document.getElementById('userCity').value.trim();
+      document.getElementById('modalFormWrap').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+      document.getElementById('successMsg').textContent =
+        `Thank you, ${name}! We have noted your interest as a ${role} from ${city} for our Rs. 250 Debate Bootcamp.`;
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
